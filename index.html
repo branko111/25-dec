@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello Branko</title>
+<style>
+  :root { color-scheme: light dark; --bg: #e8f0ff; --ink: #14286e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101a45; --ink: #ffe08a; }
+  }
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: grid;
+    place-items: center;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  }
+  h1 {
+    margin: 0;
+    padding: 1rem;
+    font-size: clamp(3rem, 12vw, 9rem);
+    text-align: center;
+    line-height: 1.05;
+  }
+</style>
+</head>
+<body>
+  <h1>Hello Branko</h1>
+</body>
+</html>
